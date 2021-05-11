@@ -1,0 +1,1 @@
+Yaroslav Reshetnyak - Full Stack Developer, company worker, shaper
